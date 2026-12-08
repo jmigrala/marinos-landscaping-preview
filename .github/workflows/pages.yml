@@ -1,0 +1,38 @@
+name: Deploy preview to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble built site
+        run: bash render-build.sh
+      - name: Prefix root-relative links for the project-site path
+        run: |
+          BASE="/${GITHUB_REPOSITORY#*/}"
+          find site -name '*.html' -exec sed -i -E "s#(href|src)=\"/([^/])#\1=\"${BASE}/\2#g; s#(href|src)=\"/\"#\1=\"${BASE}/\"#g" {} +
+          sed -i -E "s#url\(/#url(${BASE}/#g" site/styles.css
+          touch site/.nojekyll
+          grep -o 'href="[^"]*"' site/index.html | head -5
+      - name: Publish to gh-pages branch
+        run: |
+          cd site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Deploy preview from ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+      - name: Try to enable Pages on gh-pages (may need a one-time manual click)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages" -f build_type=legacy -f "source[branch]=gh-pages" -f "source[path]=/" || echo "enable via API not permitted"
+          gh api "repos/${GITHUB_REPOSITORY}/pages" || true
