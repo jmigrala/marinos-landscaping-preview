@@ -1,0 +1,518 @@
+{
+ "002": {
+  "cat": "fence",
+  "desc": "Wood privacy fence top with black post cap and wire mesh panel, dusk",
+  "w": 375,
+  "h": 500
+ },
+ "003": {
+  "cat": "hardscape",
+  "desc": "Paver/stone patio with rock bed, patio furniture, striped lawn",
+  "w": 1400,
+  "h": 1050
+ },
+ "004": {
+  "cat": "fence",
+  "desc": "3-rail wood split-rail (post & rail) fence",
+  "w": 600,
+  "h": 800
+ },
+ "006": {
+  "cat": "lawn",
+  "desc": "Striped lawn in front of yellow house (mowing)",
+  "w": 1400,
+  "h": 1050
+ },
+ "007": {
+  "cat": "fence",
+  "desc": "Wood privacy fence, new install",
+  "w": 1400,
+  "h": 1050
+ },
+ "008": {
+  "cat": "fence",
+  "desc": "Fence detail: wood rail with wire mesh, dusk",
+  "w": 1050,
+  "h": 1400
+ },
+ "009": {
+  "cat": "lawn",
+  "desc": "Striped lawn, yellow house (mowing)",
+  "w": 1400,
+  "h": 1050
+ },
+ "010": {
+  "cat": "hardscape",
+  "desc": "Paver patio with fresh black mulch bed and arborvitae",
+  "w": 1400,
+  "h": 1050
+ },
+ "011": {
+  "cat": "beds",
+  "desc": "Landscape bed: fresh mulch, evergreens, stone-front house",
+  "w": 1400,
+  "h": 630
+ },
+ "012": {
+  "cat": "grading",
+  "desc": "Tractor/auger drilling in yard (fence post or grading work)",
+  "w": 1050,
+  "h": 1400
+ },
+ "013": {
+  "cat": "hardscape",
+  "desc": "Concrete walkway with spiral evergreens and stone bed",
+  "w": 1400,
+  "h": 1050
+ },
+ "014": {
+  "cat": "pool",
+  "desc": "Graded pool-area yard beside white vinyl fence",
+  "w": 1400,
+  "h": 788
+ },
+ "015": {
+  "cat": "hardscape",
+  "desc": "River-rock drainage swale beside concrete walk",
+  "w": 957,
+  "h": 960
+ },
+ "016": {
+  "cat": "fence",
+  "desc": "Wood fence posts/rails being installed, crew member",
+  "w": 719,
+  "h": 960
+ },
+ "017": {
+  "cat": "pool",
+  "desc": "Pool area graded, vinyl fence in background",
+  "w": 1400,
+  "h": 788
+ },
+ "018": {
+  "cat": "fence",
+  "desc": "Wood privacy fence along lawn",
+  "w": 1400,
+  "h": 1038
+ },
+ "019": {
+  "cat": "beds",
+  "desc": "Stone-bed landscaping with shrubs and curved concrete walk",
+  "w": 1400,
+  "h": 630
+ },
+ "021": {
+  "cat": "fence",
+  "desc": "3-rail wood split-rail fence",
+  "w": 600,
+  "h": 800
+ },
+ "022": {
+  "cat": "beds",
+  "desc": "Before/after collage: patio/entry area",
+  "w": 800,
+  "h": 799
+ },
+ "023": {
+  "cat": "grading",
+  "desc": "Timber edging/retaining border along side of house (in progress)",
+  "w": 1050,
+  "h": 1400
+ },
+ "024": {
+  "cat": "hardscape",
+  "desc": "Paver patio with black mulch bed and evergreens",
+  "w": 960,
+  "h": 720
+ },
+ "025": {
+  "cat": "beds",
+  "desc": "Before/after collage: front porch landscaping",
+  "w": 800,
+  "h": 799
+ },
+ "026": {
+  "cat": "beds",
+  "desc": "Brick ranch with landscaped mulch bed",
+  "w": 752,
+  "h": 1008
+ },
+ "027": {
+  "cat": "beds",
+  "desc": "Stone/rock bed with shrubs beside walkway",
+  "w": 1280,
+  "h": 576
+ },
+ "028": {
+  "cat": "beds",
+  "desc": "Flower beds and shrubs at front porch",
+  "w": 800,
+  "h": 600
+ },
+ "029": {
+  "cat": "grading",
+  "desc": "Graded bare soil (lawn prep / seeding)",
+  "w": 1050,
+  "h": 1400
+ },
+ "030": {
+  "cat": "grading",
+  "desc": "Graded soil beside house",
+  "w": 600,
+  "h": 800
+ },
+ "031": {
+  "cat": "grading",
+  "desc": "Excavation/grading with worker in orange vest",
+  "w": 600,
+  "h": 800
+ },
+ "032": {
+  "cat": "grading",
+  "desc": "Fence line / slope behind property",
+  "w": 600,
+  "h": 800
+ },
+ "033": {
+  "cat": "fence",
+  "desc": "Wire-and-wood fence in sunny yard",
+  "w": 1400,
+  "h": 1050
+ },
+ "034": {
+  "cat": "beds",
+  "desc": "Mulched bed against brick house",
+  "w": 600,
+  "h": 800
+ },
+ "036": {
+  "cat": "hardscape",
+  "desc": "Stone paver walkway with gravel border",
+  "w": 1134,
+  "h": 1332
+ },
+ "037": {
+  "cat": "hardscape",
+  "desc": "Before/after collage: paver walkway installed",
+  "w": 800,
+  "h": 799
+ },
+ "038": {
+  "cat": "lawn",
+  "desc": "Striped lawn, yellow house (mowing)",
+  "w": 800,
+  "h": 600
+ },
+ "039": {
+  "cat": "fence",
+  "desc": "Wood split-rail fence",
+  "w": 800,
+  "h": 600
+ },
+ "040": {
+  "cat": "beds",
+  "desc": "Before/after collage: front beds & walk",
+  "w": 800,
+  "h": 799
+ },
+ "041": {
+  "cat": "garden",
+  "desc": "Fenced front yard with garden bed and Marino's yard sign",
+  "w": 1400,
+  "h": 788
+ },
+ "042": {
+  "cat": "beds",
+  "desc": "Before/after collage: wood fence and front bed",
+  "w": 800,
+  "h": 799
+ },
+ "043": {
+  "cat": "fence",
+  "desc": "White vinyl fence (image has gray letterbox padding - crop before use)",
+  "w": 1400,
+  "h": 476
+ },
+ "044": {
+  "cat": "fence",
+  "desc": "Black chain-link fence (image has black letterbox padding - crop before use)",
+  "w": 1400,
+  "h": 489
+ },
+ "045": {
+  "cat": "fence",
+  "desc": "Wood privacy fence along lawn",
+  "w": 1038,
+  "h": 1400
+ },
+ "046": {
+  "cat": "garden",
+  "desc": "Raised timber garden bed with Marino's sign",
+  "w": 1400,
+  "h": 788
+ },
+ "047": {
+  "cat": "garden",
+  "desc": "Before/after collage: raised garden bed",
+  "w": 800,
+  "h": 799
+ },
+ "051": {
+  "cat": "beds",
+  "desc": "Round black-mulch bed with shrubs at front walk",
+  "w": 1400,
+  "h": 788
+ },
+ "052": {
+  "cat": "beds",
+  "desc": "Before/after collage: mulch bed",
+  "w": 800,
+  "h": 799
+ },
+ "053": {
+  "cat": "beds",
+  "desc": "Round mulch bed with shrubs and perennials",
+  "w": 1400,
+  "h": 788
+ },
+ "054": {
+  "cat": "beds",
+  "desc": "Before/after collage: mulch bed",
+  "w": 800,
+  "h": 799
+ },
+ "056": {
+  "cat": "fence",
+  "desc": "White vinyl privacy fence, backyard",
+  "w": 1400,
+  "h": 788
+ },
+ "057": {
+  "cat": "fence",
+  "desc": "Black chain-link fence",
+  "w": 1400,
+  "h": 933
+ },
+ "058": {
+  "cat": "fence",
+  "desc": "Black aluminum/ornamental fence",
+  "w": 960,
+  "h": 720
+ },
+ "059": {
+  "cat": "fence",
+  "desc": "Wood split-rail fence across yard",
+  "w": 960,
+  "h": 720
+ },
+ "060": {
+  "cat": "fence",
+  "desc": "Wood post fence with wire mesh",
+  "w": 1400,
+  "h": 1050
+ },
+ "061": {
+  "cat": "beds",
+  "desc": "Mulched bed along blue house with AC unit",
+  "w": 1400,
+  "h": 788
+ },
+ "062": {
+  "cat": "beds",
+  "desc": "Before/after collage: mulch bed along house",
+  "w": 800,
+  "h": 799
+ },
+ "063": {
+  "cat": "beds",
+  "desc": "Black mulch bed with new wood bench/deck and garden statue",
+  "w": 1400,
+  "h": 788
+ },
+ "064": {
+  "cat": "beds",
+  "desc": "Before/after collage: backyard bed and bench",
+  "w": 800,
+  "h": 799
+ },
+ "065": {
+  "cat": "beds",
+  "desc": "Before/after collage: bed edging and mulch",
+  "w": 800,
+  "h": 799
+ },
+ "066": {
+  "cat": "pool",
+  "desc": "Pool excavation site, graded and ready",
+  "w": 1400,
+  "h": 788
+ },
+ "067": {
+  "cat": "grading",
+  "desc": "Graded yard with soil pile beside house",
+  "w": 1400,
+  "h": 1050
+ },
+ "068": {
+  "cat": "beds",
+  "desc": "Stone/rock bed with shrubs, concrete walk",
+  "w": 1400,
+  "h": 630
+ },
+ "069": {
+  "cat": "beds",
+  "desc": "Black mulch bed with shrubs",
+  "w": 800,
+  "h": 600
+ },
+ "070": {
+  "cat": "beds",
+  "desc": "Before/after collage: patio entry and plantings",
+  "w": 800,
+  "h": 800
+ },
+ "071": {
+  "cat": "fence",
+  "desc": "Fence post cap detail, dusk",
+  "w": 600,
+  "h": 800
+ },
+ "072": {
+  "cat": "fence",
+  "desc": "Wood fence with wire mesh, dusk",
+  "w": 600,
+  "h": 800
+ },
+ "073": {
+  "cat": "fence",
+  "desc": "Black aluminum fence along lawn",
+  "w": 960,
+  "h": 720
+ },
+ "074": {
+  "cat": "fence",
+  "desc": "Yard with fence in distance",
+  "w": 600,
+  "h": 800
+ },
+ "075": {
+  "cat": "fence",
+  "desc": "Tall wood privacy fence",
+  "w": 800,
+  "h": 600
+ },
+ "076": {
+  "cat": "fence",
+  "desc": "Wood split-rail fence along road",
+  "w": 800,
+  "h": 600
+ },
+ "077": {
+  "cat": "fence",
+  "desc": "Wood split-rail fence",
+  "w": 1050,
+  "h": 1400
+ },
+ "078": {
+  "cat": "fence",
+  "desc": "Black aluminum fence",
+  "w": 600,
+  "h": 800
+ },
+ "079": {
+  "cat": "fence",
+  "desc": "Split-rail with wire mesh (collage)",
+  "w": 1400,
+  "h": 1400
+ },
+ "080": {
+  "cat": "fence",
+  "desc": "White vinyl privacy fence",
+  "w": 1080,
+  "h": 810
+ },
+ "081": {
+  "cat": "fence",
+  "desc": "Split-rail fence with gate and mesh, being built",
+  "w": 800,
+  "h": 600
+ },
+ "082": {
+  "cat": "fence",
+  "desc": "Wood and wire fence",
+  "w": 600,
+  "h": 800
+ },
+ "083": {
+  "cat": "fence",
+  "desc": "Black aluminum fence with gate",
+  "w": 1080,
+  "h": 810
+ },
+ "084": {
+  "cat": "fence",
+  "desc": "Yard with split-rail fence",
+  "w": 800,
+  "h": 600
+ },
+ "085": {
+  "cat": "fence",
+  "desc": "Crew building wood fence panels",
+  "w": 1400,
+  "h": 1050
+ },
+ "086": {
+  "cat": "fence",
+  "desc": "Crew installing split-rail fence on driveway edge",
+  "w": 800,
+  "h": 600
+ },
+ "087": {
+  "cat": "fence",
+  "desc": "Black aluminum fence",
+  "w": 1050,
+  "h": 1400
+ },
+ "088": {
+  "cat": "fence",
+  "desc": "Split-rail fence install by driveway",
+  "w": 1400,
+  "h": 1050
+ },
+ "089": {
+  "cat": "fence",
+  "desc": "White vinyl privacy fence",
+  "w": 1080,
+  "h": 810
+ },
+ "091": {
+  "cat": "fence",
+  "desc": "Black aluminum fence",
+  "w": 1050,
+  "h": 1400
+ },
+ "092": {
+  "cat": "fence",
+  "desc": "Split-rail fence by driveway",
+  "w": 1400,
+  "h": 1050
+ },
+ "094": {
+  "cat": "pool",
+  "desc": "Pool site, graded/stone base, fenced yard",
+  "w": 1400,
+  "h": 1050
+ },
+ "095": {
+  "cat": "fence",
+  "desc": "Fence line with posts set, autumn trees",
+  "w": 1050,
+  "h": 1400
+ },
+ "097": {
+  "cat": "fence",
+  "desc": "Fence line with posts set, tall leaning shot",
+  "w": 1050,
+  "h": 1400
+ }
+}
